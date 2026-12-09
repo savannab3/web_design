@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cosmic Slice Pizza | Contact</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <header>
+        <h1 class="logo">COSMIC SLICE PIZZA</h1>
+        <p class="tagline">We would love to hear from your planet.</p>
+    </header>
+
+    <nav>
+        <ul class="nav-list">
+            <li><a href="index.html">Home</a></li>
+
+            <li class="dropdown">
+                <a href="menu.html">Menu ▼</a>
+                <ul class="dropdown-menu">
+                    <li><a href="menu.html#pizza">Pizza</a></li>
+                    <li><a href="menu.html#sides">Sides &amp; Drinks</a></li>
+                </ul>
+            </li>
+
+            <li class="dropdown">
+                <a href="about.html">About ▼</a>
+                <ul class="dropdown-menu">
+                    <li><a href="about.html#story">Our Story</a></li>
+                    <li><a href="about.html#crew">Meet the Crew</a></li>
+                </ul>
+            </li>
+
+            <li><a href="about.html#gallery">Gallery</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <div class="hero">
+            <h2>Contact Mission Control</h2>
+
+            <p>
+                Any questions, inquiries, or suggestions? Message us!
+            </p>
+        </div>
+
+        <div class="content-box">
+
+            <h2>Visit our Diner</h2>
+
+            <p><strong>Address:</strong>
+                888 Milky Way, Lakewood, CO 80226</p>
+
+            <p><strong>Hours:</strong>
+            Open Daily 11 a.m. - 11 p.m.</p>
+
+            <p><strong>Phone:</strong>
+            (720) 888-8888</p>
+            
+        </div>
+
+        <div class="form-container">
+
+            <h2>Contact Us Here</h2>
+
+            <form id="contact-form" novalidate>
+
+                <div class="form-group">
+                    <label for="name">Full Name</label>
+                    <input type="text" id="name" name="name">
+                    <p class="error-message" id="name-error"></p>
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Email Address</label>
+                    <input type="text" id="email" name="email">
+                    <p class="error-message" id="email-error"></p>
+                </div>
+
+                <div class="form-group">
+                    <label for="message">Message</label>
+                    <textarea id="message" name="message"></textarea>
+                    <p class="error-message" id="message-error"></p>
+                </div>
+
+                <button class="submit-button" type="submit">
+                    Send Message
+                </button>
+
+                <p id="form-success"></p>
+            </form>
+        </div>
+    </main>
+    
+    <footer>
+
+        <p>
+
+            &copy; 2026 Cosmic Slice Pizza | 
+            We value your feedback!
+        </p>
+    </footer>
+    
+</body>
+</html>
